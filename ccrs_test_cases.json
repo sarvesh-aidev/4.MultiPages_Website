@@ -1,0 +1,98 @@
+[
+    {
+        "Scenario": "CCRs",
+        "Test Number": 1,
+        "Test Iteration": "1.1",
+        "Operation": "UUT moving at 50 kmph, target vehicle stationary at 50 meters, 50% overlap",
+        "Detailed Steps": [
+            "Start evaluation",
+            "Start moving ego vehicle",
+            "Reach 50 kmph",
+            "Let speed stabilize",
+            "Detect target stationary vehicle",
+            "Let AEB function",
+            "Wait for some time"
+        ],
+        "Expectation": "Approach warning activated, Collision warning activated, Emergency Braking initiated"
+    },
+    {
+        "Scenario": "CCRs",
+        "Test Number": 1,
+        "Test Iteration": "1.2",
+        "Operation": "UUT moving at 30 kmph, target vehicle stationary at 30 meters, 100% overlap",
+        "Detailed Steps": [
+            "Start evaluation",
+            "Start moving ego vehicle",
+            "Reach 30 kmph",
+            "Let speed stabilize",
+            "Detect target stationary vehicle",
+            "Let AEB function",
+            "Wait for some time"
+        ],
+        "Expectation": "Approach warning activated, Collision warning activated, Emergency Braking initiated"
+    },
+    {
+        "Scenario": "CCRs",
+        "Test Number": 1,
+        "Test Iteration": "1.3",
+        "Operation": "UUT moving at 60 kmph, target vehicle stationary at 60 meters, 30% overlap",
+        "Detailed Steps": [
+            "Start evaluation",
+            "Start moving ego vehicle",
+            "Reach 60 kmph",
+            "Let speed stabilize",
+            "Detect target stationary vehicle",
+            "Let AEB function",
+            "Wait for some time"
+        ],
+        "Expectation": "Approach warning activated, no Collision warning, no Emergency Braking"
+    },
+    {
+        "Scenario": "CCRs",
+        "Test Number": 1,
+        "Test Iteration": "1.4",
+        "Operation": "UUT moving at 40 kmph, target vehicle stationary at 20 meters, 70% overlap",
+        "Detailed Steps": [
+            "Start evaluation",
+            "Start moving ego vehicle",
+            "Reach 40 kmph",
+            "Let speed stabilize",
+            "Detect target stationary vehicle",
+            "Let AEB function",
+            "Wait for some time"
+        ],
+        "Expectation": "Approach warning activated, Collision warning activated, Emergency Braking initiated"
+    },
+    {
+        "Scenario": "CCRs",
+        "Test Number": 1,
+        "Test Iteration": "1.5",
+        "Operation": "UUT moving at 70 kmph, target vehicle stationary at 70 meters, 20% overlap",
+        "Detailed Steps": [
+            "Start evaluation",
+            "Start moving ego vehicle",
+            "Reach 70 kmph",
+            "Let speed stabilize",
+            "Detect target stationary vehicle",
+            "Let AEB function",
+            "Wait for some time"
+        ],
+        "Expectation": "Approach warning activated, no Collision warning, no Emergency Braking"
+    },
+    {
+        "Scenario": "CCRs",
+        "Test Number": 1,
+        "Test Iteration": "1.6",
+        "Operation": "UUT moving at 25 kmph, target vehicle stationary at 25 meters, 100% overlap",
+        "Detailed Steps": [
+            "Start evaluation",
+            "Start moving ego vehicle",
+            "Reach 25 kmph",
+            "Let speed stabilize",
+            "Detect target stationary vehicle",
+            "Let AEB function",
+            "Wait for some time"
+        ],
+        "Expectation": "Approach warning activated, Collision warning activated, Emergency Braking initiated"
+    }
+]

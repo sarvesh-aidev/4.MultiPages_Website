@@ -1,0 +1,11 @@
+Scenario,Test Number,Operation,Expectation
+CCRs (Car-to-Car Rear stationary),1,"Unit Under Test moving at 50 kmph, target vehicle stationary at 50 meters, 50% overlap",Approach and collision warnings activated.
+CCRs (Car-to-Car Rear stationary),2,"Unit Under Test moving at 30 kmph, target vehicle stationary at 30 meters, 100% overlap","Approach and collision warnings activated, emergency braking initiated."
+CCRs (Car-to-Car Rear stationary),3,"Unit Under Test moving at 60 kmph, target vehicle stationary at 80 meters, 30% overlap.","Approach warning activated, no collision warning or braking."
+CCRs (Car-to-Car Rear stationary),4,"Unit Under Test moving at 40 kmph, target vehicle stationary at 40 meters, with a large obstacle (truck) blocking the target vehicle.",No approach or collision warnings.
+CCRs (Car-to-Car Rear stationary),5,"Unit Under Test moving at 50 kmph, target vehicle stationary at 50 meters, with a glare from the sun.",Evaluate AEB system performance under reduced visibility conditions.
+CCRs (Car-to-Car Rear stationary),6,"Unit Under Test moving at 60 kmph, target vehicle stationary at 60 meters, with wet road conditions.",Evaluate AEB system performance on slippery surfaces.
+CCRs (Car-to-Car Rear stationary),7,"Unit Under Test moving at 50 kmph, target vehicle stationary at 50 meters, with a different vehicle type (SUV, truck).",Evaluate AEB system performance with different target vehicle sizes and shapes.
+CCRs (Car-to-Car Rear stationary),8,"Unit Under Test moving at 40 kmph, target vehicle stationary at 40 meters, with a dark-colored target vehicle.",Evaluate AEB system performance with low-contrast targets.
+CCRs (Car-to-Car Rear stationary),9,"Unit Under Test moving at 50 kmph, target vehicle stationary at 50 meters, with a sudden appearance of the target vehicle.",Evaluate AEB system reaction time to unexpected obstacles.
+CCRs (Car-to-Car Rear stationary),10,"Unit Under Test moving at 30 kmph, target vehicle stationary at 30 meters, with a faulty sensor (radar or camera).",Evaluate system behavior with sensor failures.
